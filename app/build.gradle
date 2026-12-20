@@ -2,7 +2,7 @@ plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
 }
-
+ 
 android {
     namespace = "lk.bodimhub.app"
     compileSdk = 35
