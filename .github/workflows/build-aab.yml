@@ -36,7 +36,7 @@ jobs:
           ANDROID_STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-                  run: |
+        run: |
           chmod +x gradlew || true
           gradle bundleRelease --stacktrace
       - name: Upload AAB Artifact
